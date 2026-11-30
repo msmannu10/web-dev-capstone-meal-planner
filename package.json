@@ -1,0 +1,25 @@
+{
+  "name": "recipe-hub",
+  "version": "1.0.0",
+  "description": "RecipeHub - Fullstack Recipe Sharing & Weekly Meal Planner",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server",
+    "test:api": "node server/test-api.js"
+  },
+  "keywords": [
+    "recipe",
+    "meal-planner",
+    "express",
+    "mongoose",
+    "mongodb",
+    "react",
+    "context-api",
+    "jwt",
+    "bcrypt"
+  ],
+  "author": "",
+  "license": "ISC"
+}
